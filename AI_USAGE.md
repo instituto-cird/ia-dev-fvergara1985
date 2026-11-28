@@ -55,7 +55,7 @@ Fuente: Feng, K. J. K., McDonald, D. W. y Zhang, A. X. (2025). *Levels of Autono
 | Qué hubo que corregir o rehacer | La conexión desde el entorno restringido requirió autorización de red. El proveedor chico presentó saturación intermitente. OpenRouter agotó la cuota diaria y la repetición quedó con nueve casos del grande pendientes. La auditoría detectó CVE-2026-126360 en opentelemetry-api 1.45.1; se actualizó únicamente ese paquete a 1.45.2 en uv.lock, según la consigna. Tras sincronizar se restauró el extra ui que estaba instalado. |
 | Cómo se verificó | Se comprobaron los 20 identificadores de cada CSV de la ronda elegida, sus etiquetas, los cálculos de la cascada y los tres puntos del gráfico. La tabla elegida contiene chico 19/20, grande 20/20 y cascada 20/20. Se identificó un único desacuerdo de categoría, R12, y una diferencia de confianza en R19. Aprobaron uv lock --check, Ruff, mypy y Bandit. Pytest obtuvo 46 passed, 3 skipped y 100 % de cobertura. La auditoría final informó que no encontró vulnerabilidades conocidas. |
 | Qué decisión fue propia | La persona solicitó repetir las corridas completas y luego eligió utilizar la primera ronda completa para terminar la entrega, al agotarse la cuota de OpenRouter. |
-| Commit o PR | Pendiente de preparar el commit y abrir el pull request del Lab 1. |
+| Commit o PR | https://github.com/instituto-cird/ia-dev-fvergara1985/pull/2 |
 
 <!-- Copiar el bloque de la entrada para cada nueva (001, 002…) -->
 
