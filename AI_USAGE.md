@@ -43,6 +43,20 @@ Fuente: Feng, K. J. K., McDonald, D. W. y Zhang, A. X. (2025). *Levels of Autono
 | Qué decisión fue propia |  Elegí construir un sistema comercial y ejecuté personalmente los comandos y los cambios del README.  |
 | Commit o PR |  https://github.com/instituto-cird/ia-dev-fvergara1985/pull/1 |
 
+### Entrada 002 · Lab 1 · Corridas y decisión
+
+| Campo | Detalle |
+|---|---|
+| Fecha | 2026-11-27 |
+| Herramienta | ChatGPT / Codex |
+| Nivel de autonomía | 3 consultor |
+| Para qué se usó | Comprender la ejecución del kit, repetir la evaluación de los 20 reclamos y preparar una decisión basada en una ronda completa. |
+| Qué hizo la IA | Explicó cómo copiar el kit y cargar la clave según la terminal utilizada. Respaldó los resultados anteriores en logs/ y ejecutó una repetición con guardado por reclamo y esperas mayores ante errores 429. Completó 20 casos nuevos del chico y 11 del grande. Tras la elección de la persona, verificó la primera ronda completa y redactó lab1/DECISION.md a partir de sus tres CSV, resumen y gráfico. |
+| Qué hubo que corregir o rehacer | La conexión desde el entorno restringido requirió autorización de red. El proveedor chico presentó saturación intermitente. OpenRouter agotó la cuota diaria y la repetición quedó con nueve casos del grande pendientes. La auditoría detectó CVE-2026-126360 en opentelemetry-api 1.45.1; se actualizó únicamente ese paquete a 1.45.2 en uv.lock, según la consigna. Tras sincronizar se restauró el extra ui que estaba instalado. |
+| Cómo se verificó | Se comprobaron los 20 identificadores de cada CSV de la ronda elegida, sus etiquetas, los cálculos de la cascada y los tres puntos del gráfico. La tabla elegida contiene chico 19/20, grande 20/20 y cascada 20/20. Se identificó un único desacuerdo de categoría, R12, y una diferencia de confianza en R19. Aprobaron uv lock --check, Ruff, mypy y Bandit. Pytest obtuvo 46 passed, 3 skipped y 100 % de cobertura. La auditoría final informó que no encontró vulnerabilidades conocidas. |
+| Qué decisión fue propia | La persona solicitó repetir las corridas completas y luego eligió utilizar la primera ronda completa para terminar la entrega, al agotarse la cuota de OpenRouter. |
+| Commit o PR | https://github.com/instituto-cird/ia-dev-fvergara1985/pull/2 |
+
 <!-- Copiar el bloque de la entrada para cada nueva (001, 002…) -->
 
 ---
